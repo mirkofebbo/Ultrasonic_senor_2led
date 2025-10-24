@@ -11,8 +11,8 @@
 
                     
 //Setup pins
-#define TRIG_PIN 7    // Trigger
-#define ECHO_PIN 8    // Echo
+#define TRIG_PIN 9    // Trigger
+#define ECHO_PIN 10    // Echo
 #define RED_LED_PIN 13 
 #define GREEN_LED_PIN 12
 
